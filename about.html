@@ -1,0 +1,464 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us — EPIC Lawn Care</title>
+    <meta name="description" content="Learn about EPIC Lawn Care's story, meet our team, and find answers to frequently asked questions. Locally owned and community focused in Lexington, Kentucky.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      :root { color-scheme: light; }
+      body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+      /* Smooth fade-up utility */
+      .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+      .reveal.show { opacity: 1; transform: translateY(0); }
+    </style>
+  </head>
+
+  <body class="antialiased bg-neutral-50 text-neutral-800">
+    <!-- Top announcement -->
+    <div class="bg-gradient-to-r from-emerald-700 via-emerald-600 to-green-700 text-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 text-sm flex items-center justify-center gap-3">
+        <div class="flex items-center gap-2">
+          <i data-lucide="sprout" class="w-4 h-4"></i>
+          <span class="tracking-tight">Instant estimate for 8‑step Fertilization &amp; Weed Control</span>
+        </div>
+        <a href="index.html#quote" class="inline-flex items-center gap-1 text-emerald-50 underline underline-offset-4 decoration-emerald-200 hover:text-white">
+          Click here for a free quote
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/80 border-b border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-md bg-gradient-to-br from-green-700 to-emerald-600 grid place-items-center shadow-sm">
+            <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="text-xl tracking-tight font-semibold text-green-800">EPIC</div>
+            <div class="text-[10px] uppercase tracking-widest text-emerald-600 font-medium">Lawn Care</div>
+          </div>
+        </a>
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="index.html" class="text-neutral-700 hover:text-neutral-900">Home</a>
+          <a href="estimate.html" class="text-neutral-700 hover:text-neutral-900">Estimate</a>
+          <a href="about.html" class="text-emerald-600 font-medium">About</a>
+          <a href="services.html" class="text-neutral-700 hover:text-neutral-900">Services</a>
+          <a href="employment.html" class="text-neutral-700 hover:text-neutral-900">Employment</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-3">
+          <a href="tel:+18594946847" class="inline-flex items-center gap-2 text-sm text-neutral-700 hover:text-neutral-900">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-600"></i>
+            1 (859) 494‑6847
+          </a>
+          <a href="index.html#quote" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 transition-colors">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Get a quote
+          </a>
+        </div>
+        <!-- Mobile -->
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-neutral-200 hover:bg-neutral-100">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="mobileNav" class="md:hidden hidden border-t border-neutral-200 bg-white">
+        <div class="px-4 py-3 flex flex-col gap-3 text-sm">
+          <a href="index.html" class="py-2">Home</a>
+          <a href="estimate.html" class="py-2">Estimate</a>
+          <a href="about.html" class="py-2 text-emerald-600 font-medium">About</a>
+          <a href="services.html" class="py-2">Services</a>
+          <a href="employment.html" class="py-2">Employment</a>
+          <a href="index.html#quote" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Get a quote
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-br from-green-900 via-emerald-800 to-green-700">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center text-white">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl tracking-tight font-semibold leading-tight">
+            About EPIC Lawn Care
+          </h1>
+          <p class="mt-4 text-white/90 text-base sm:text-lg max-w-2xl mx-auto">
+            Locally owned, community focused, and committed to transforming your outdoor space into something extraordinary.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Story -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Our Story</h2>
+            <div class="mt-6 space-y-4 text-neutral-600">
+              <p>
+                EPIC Lawn Care was founded as a means to put a student through college. Dave Miller, one of our owners, launched the business in his junior year at the University of Kentucky, building on years of experience working in his father's lawn care business from age 14 until graduating from Tates Creek High School.
+              </p>
+              <p>
+                After graduating from UK with a double major in Business Management and Business Finance, Dave continued the business, expanding its customer base and services. Today, EPIC Lawn Care manages over 800 properties across Lexington and surrounding areas.
+              </p>
+              <p>
+                Recently, Dave's parents, Jim and Audrey Miller, joined the team. Jim serves as a pastor at Oasis Community Church, while Audrey enjoys babysitting her 13 grandchildren. Together, we bring decades of experience and a family-first approach to lawn care.
+              </p>
+            </div>
+            <div class="mt-8 flex items-center gap-4">
+              <div class="flex items-center gap-2">
+                <i data-lucide="map-pin" class="w-5 h-5 text-emerald-600"></i>
+                <span class="text-sm text-neutral-600">Lexington, Kentucky</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <i data-lucide="calendar" class="w-5 h-5 text-emerald-600"></i>
+                <span class="text-sm text-neutral-600">15+ years experience</span>
+              </div>
+            </div>
+          </div>
+          <div class="reveal">
+            <div class="relative">
+              <img src="images/about.jpg" alt="Dave Miller, founder of EPIC Lawn Care" class="w-full h-96 object-cover rounded-2xl shadow-lg">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meet the Team -->
+    <section class="bg-gradient-to-br from-neutral-50 to-emerald-50/30">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Meet the Team</h2>
+          <p class="mt-3 text-neutral-600 max-w-2xl mx-auto">
+            Our experienced team of professionals is dedicated to delivering exceptional lawn care services with a personal touch.
+          </p>
+        </div>
+        
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Team Member 1 -->
+          <div class="bg-white rounded-xl p-6 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=400&auto=format&fit=crop" alt="Jose Mendoza" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+              <h3 class="text-lg font-semibold text-neutral-900">Jose Mendoza</h3>
+              <p class="text-sm text-emerald-600 mt-1">Lead Technician</p>
+              <p class="text-sm text-neutral-600 mt-2">5+ years with EPIC. Specializes in fertilization and weed control programs.</p>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="bg-white rounded-xl p-6 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=400&auto=format&fit=crop" alt="Daniel East" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+              <h3 class="text-lg font-semibold text-neutral-900">Daniel East</h3>
+              <p class="text-sm text-emerald-600 mt-1">Mowing Specialist</p>
+              <p class="text-sm text-neutral-600 mt-2">Expert in precision mowing and lawn maintenance. 4+ years experience.</p>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="bg-white rounded-xl p-6 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400&auto=format&fit=crop" alt="Jordan Naylor" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+              <h3 class="text-lg font-semibold text-neutral-900">Jordan Naylor</h3>
+              <p class="text-sm text-emerald-600 mt-1">Landscaping Expert</p>
+              <p class="text-sm text-neutral-600 mt-2">Creative designer with expertise in bed design and seasonal plantings.</p>
+            </div>
+          </div>
+
+          <!-- Team Member 4 -->
+          <div class="bg-white rounded-xl p-6 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400&auto=format&fit=crop" alt="Wes Perry" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+              <h3 class="text-lg font-semibold text-neutral-900">Wes Perry</h3>
+              <p class="text-sm text-emerald-600 mt-1">Aeration Specialist</p>
+              <p class="text-sm text-neutral-600 mt-2">Focuses on soil health through aeration and overseeding programs.</p>
+            </div>
+          </div>
+
+          <!-- Team Member 5 -->
+          <div class="bg-white rounded-xl p-6 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop" alt="Jeremiah Mullet" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+              <h3 class="text-lg font-semibold text-neutral-900">Jeremiah Mullet</h3>
+              <p class="text-sm text-emerald-600 mt-1">Pest Control Expert</p>
+              <p class="text-sm text-neutral-600 mt-2">Specializes in grub and pest control treatments for healthy lawns.</p>
+            </div>
+          </div>
+
+          <!-- Team Member 6 -->
+          <div class="bg-white rounded-xl p-6 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?q=80&w=400&auto=format&fit=crop" alt="Daniel Rosedale" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+              <h3 class="text-lg font-semibold text-neutral-900">Daniel Rosedale</h3>
+              <p class="text-sm text-emerald-600 mt-1">Equipment Manager</p>
+              <p class="text-sm text-neutral-600 mt-2">Ensures all equipment is maintained and operating at peak performance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values & Mission -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Our Values</h2>
+          <p class="mt-3 text-neutral-600 max-w-2xl mx-auto">
+            The principles that guide everything we do at EPIC Lawn Care.
+          </p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center reveal">
+            <div class="h-16 w-16 rounded-full bg-emerald-100 mx-auto mb-4 flex items-center justify-center">
+              <i data-lucide="shield-check" class="w-8 h-8 text-emerald-600"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Reliability</h3>
+            <p class="text-neutral-600">We show up when we say we will, with consistent quality service you can count on.</p>
+          </div>
+          
+          <div class="text-center reveal">
+            <div class="h-16 w-16 rounded-full bg-emerald-100 mx-auto mb-4 flex items-center justify-center">
+              <i data-lucide="heart" class="w-8 h-8 text-emerald-600"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Community Focus</h3>
+            <p class="text-neutral-600">As a locally owned business, we're invested in the success of our Lexington community.</p>
+          </div>
+          
+          <div class="text-center reveal">
+            <div class="h-16 w-16 rounded-full bg-emerald-100 mx-auto mb-4 flex items-center justify-center">
+              <i data-lucide="star" class="w-8 h-8 text-emerald-600"></i>
+            </div>
+            <h3 class="text-xl font-semibold text-neutral-900 mb-3">Excellence</h3>
+            <p class="text-neutral-600">We strive for the highest standards in every service we provide, every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="bg-gradient-to-br from-neutral-50 to-emerald-50/30">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Frequently Asked Questions</h2>
+          <p class="mt-3 text-neutral-600">
+            Get answers to common questions about our lawn care services.
+          </p>
+        </div>
+        
+        <div class="space-y-4">
+          <!-- FAQ 1 -->
+          <div class="bg-white rounded-lg border border-neutral-200 reveal">
+            <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-neutral-50 transition-colors" onclick="toggleFAQ(this)">
+              <span class="font-medium text-neutral-900">Do you mow and treat residential lawns?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-emerald-600 transform transition-transform"></i>
+            </button>
+            <div class="px-6 pb-4 text-neutral-600 hidden">
+              <p>Yes! We provide comprehensive residential lawn care services including mowing, fertilization, weed control, aeration, and landscaping. Our 8-step seasonal program is designed specifically for residential properties.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="bg-white rounded-lg border border-neutral-200 reveal">
+            <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-neutral-50 transition-colors" onclick="toggleFAQ(this)">
+              <span class="font-medium text-neutral-900">How do you offer such competitive prices with legal workers?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-emerald-600 transform transition-transform"></i>
+            </button>
+            <div class="px-6 pb-4 text-neutral-600 hidden">
+              <p>We maintain competitive pricing through efficient operations, bulk purchasing power, and streamlined processes. All our employees are properly documented and legally employed, ensuring quality service and peace of mind for our customers.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="bg-white rounded-lg border border-neutral-200 reveal">
+            <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-neutral-50 transition-colors" onclick="toggleFAQ(this)">
+              <span class="font-medium text-neutral-900">Is EPIC Lawn Care insured and licensed?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-emerald-600 transform transition-transform"></i>
+            </button>
+            <div class="px-6 pb-4 text-neutral-600 hidden">
+              <p>Absolutely. We are fully licensed and insured. We carry comprehensive liability insurance and all our technicians are properly trained and certified. Your property and our team are protected.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="bg-white rounded-lg border border-neutral-200 reveal">
+            <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-neutral-50 transition-colors" onclick="toggleFAQ(this)">
+              <span class="font-medium text-neutral-900">Who does the actual work?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-emerald-600 transform transition-transform"></i>
+            </button>
+            <div class="px-6 pb-4 text-neutral-600 hidden">
+              <p>Our experienced, trained team members perform all the work. We don't use subcontractors - every service is completed by our own employees who are familiar with our standards and your property.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="bg-white rounded-lg border border-neutral-200 reveal">
+            <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-neutral-50 transition-colors" onclick="toggleFAQ(this)">
+              <span class="font-medium text-neutral-900">Does your staff speak English?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-emerald-600 transform transition-transform"></i>
+            </button>
+            <div class="px-6 pb-4 text-neutral-600 hidden">
+              <p>Yes, all our team members are fluent in English and can communicate effectively with customers. Clear communication is essential to providing excellent service.</p>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="bg-white rounded-lg border border-neutral-200 reveal">
+            <button class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-neutral-50 transition-colors" onclick="toggleFAQ(this)">
+              <span class="font-medium text-neutral-900">How do we pay?</span>
+              <i data-lucide="plus" class="w-5 h-5 text-emerald-600 transform transition-transform"></i>
+            </button>
+            <div class="px-6 pb-4 text-neutral-600 hidden">
+              <p>We accept multiple payment methods including cash, check, and credit cards. We can set up automatic billing for your convenience, and we'll always provide detailed invoices for your records.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative bg-gradient-to-br from-green-900 via-emerald-800 to-green-700">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <h3 class="text-2xl sm:text-3xl tracking-tight font-semibold text-white">Ready to work with our team?</h3>
+          <p class="mt-2 text-emerald-100">Join hundreds of homeowners who trust EPIC for their lawn care needs.</p>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="tel:+18594946847" class="inline-flex items-center gap-2 px-4 py-3 rounded-md border border-emerald-300/50 text-white hover:bg-white/10">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-200"></i>
+            Call us
+          </a>
+          <a href="index.html#quote" class="inline-flex items-center gap-2 px-5 py-3 rounded-md bg-emerald-500 text-white font-medium hover:bg-emerald-400">
+            <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+            Request a quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
+        <div class="col-span-2 md:col-span-1">
+          <div class="flex items-center gap-3">
+            <div class="h-9 w-9 rounded-md bg-gradient-to-br from-green-700 to-emerald-600 grid place-items-center shadow-sm">
+              <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="leading-tight">
+              <div class="text-lg tracking-tight font-semibold text-green-800">EPIC</div>
+              <div class="text-[10px] uppercase tracking-widest text-emerald-600 font-medium">Lawn Care</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-neutral-600">Unleash the full potential of your outdoor space.</p>
+          <div class="mt-4 flex items-center gap-3">
+            <a href="#" class="w-9 h-9 grid place-items-center rounded-md border border-neutral-200 hover:bg-neutral-50">
+              <i data-lucide="facebook" class="w-4 h-4 text-neutral-700"></i>
+            </a>
+            <a href="#" class="w-9 h-9 grid place-items-center rounded-md border border-neutral-200 hover:bg-neutral-50">
+              <i data-lucide="instagram" class="w-4 h-4 text-neutral-700"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Company</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="index.html" class="text-neutral-600 hover:text-neutral-900">Home</a></li>
+            <li><a href="about.html" class="text-neutral-600 hover:text-neutral-900">About</a></li>
+            <li><a href="work.html" class="text-neutral-600 hover:text-neutral-900">Portfolio</a></li>
+            <li><a href="reviews.html" class="text-neutral-600 hover:text-neutral-900">Reviews</a></li>
+            <li><a href="index.html#quote" class="text-neutral-600 hover:text-neutral-900">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Services</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Fertilization &amp; Weed Control</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Mowing &amp; Edging</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Aeration &amp; Overseeding</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Landscaping</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Get in touch</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li class="flex items-center gap-2 text-neutral-600">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600"></i>
+              Lexington, KY
+            </li>
+            <li>
+              <a href="tel:+18594946847" class="inline-flex items-center gap-2 text-neutral-600 hover:text-neutral-900">
+                <i data-lucide="phone" class="w-4 h-4 text-emerald-600"></i>
+                1 (859) 494‑6847
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-neutral-200 py-6">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-xs text-neutral-500 flex items-center justify-between">
+          <span>© <span id="year"></span> EPIC Lawn Care. All rights reserved.</span>
+          <a href="index.html#quote" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-neutral-100 text-neutral-700 hover:bg-neutral-200">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+            Request a quote
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Icons
+      lucide.createIcons();
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      if (menuBtn) {
+        menuBtn.addEventListener('click', () => {
+          mobileNav.classList.toggle('hidden');
+          menuBtn.innerHTML = '';
+          const icon = document.createElement('i');
+          icon.setAttribute('data-lucide', mobileNav.classList.contains('hidden') ? 'menu' : 'x');
+          icon.className = 'w-5 h-5';
+          menuBtn.appendChild(icon);
+          lucide.createIcons();
+        });
+      }
+
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Reveal on scroll
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('show');
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      // FAQ Toggle
+      function toggleFAQ(button) {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('i');
+        
+        if (content.classList.contains('hidden')) {
+          content.classList.remove('hidden');
+          icon.style.transform = 'rotate(45deg)';
+        } else {
+          content.classList.add('hidden');
+          icon.style.transform = 'rotate(0deg)';
+        }
+      }
+    </script>
+  </body>
+</html>

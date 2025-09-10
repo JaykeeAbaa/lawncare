@@ -1,0 +1,606 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services — EPIC Lawn Care</title>
+    <meta name="description" content="Comprehensive lawn care services including mowing, fertilization, weed control, aeration, landscaping, and more. Professional lawn care in Lexington, Kentucky.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      :root { color-scheme: light; }
+      body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+      /* Smooth fade-up utility */
+      .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+      .reveal.show { opacity: 1; transform: translateY(0); }
+    </style>
+  </head>
+
+  <body class="antialiased bg-neutral-50 text-neutral-800">
+    <!-- Top announcement -->
+    <div class="bg-gradient-to-r from-emerald-700 via-emerald-600 to-green-700 text-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 text-sm flex items-center justify-center gap-3">
+        <div class="flex items-center gap-2">
+          <i data-lucide="sprout" class="w-4 h-4"></i>
+          <span class="tracking-tight">Instant estimate for 8‑step Fertilization &amp; Weed Control</span>
+        </div>
+        <a href="index.html#quote" class="inline-flex items-center gap-1 text-emerald-50 underline underline-offset-4 decoration-emerald-200 hover:text-white">
+          Click here for a free quote
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/80 border-b border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-md bg-gradient-to-br from-green-700 to-emerald-600 grid place-items-center shadow-sm">
+            <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="text-xl tracking-tight font-semibold text-green-800">EPIC</div>
+            <div class="text-[10px] uppercase tracking-widest text-emerald-600 font-medium">Lawn Care</div>
+          </div>
+        </a>
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="index.html" class="text-neutral-700 hover:text-neutral-900">Home</a>
+          <a href="estimate.html" class="text-neutral-700 hover:text-neutral-900">Estimate</a>
+          <a href="about.html" class="text-neutral-700 hover:text-neutral-900">About</a>
+          <a href="services.html" class="text-emerald-600 font-medium">Services</a>
+          <a href="employment.html" class="text-neutral-700 hover:text-neutral-900">Employment</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-3">
+          <a href="tel:+18594946847" class="inline-flex items-center gap-2 text-sm text-neutral-700 hover:text-neutral-900">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-600"></i>
+            1 (859) 494‑6847
+          </a>
+          <a href="index.html#quote" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 transition-colors">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Get a quote
+          </a>
+        </div>
+        <!-- Mobile -->
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-neutral-200 hover:bg-neutral-100">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="mobileNav" class="md:hidden hidden border-t border-neutral-200 bg-white">
+        <div class="px-4 py-3 flex flex-col gap-3 text-sm">
+          <a href="index.html" class="py-2">Home</a>
+          <a href="estimate.html" class="py-2">Estimate</a>
+          <a href="about.html" class="py-2">About</a>
+          <a href="services.html" class="py-2 text-emerald-600 font-medium">Services</a>
+          <a href="employment.html" class="py-2">Employment</a>
+          <a href="index.html#quote" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Get a quote
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="bg-gradient-to-br from-green-900 via-emerald-800 to-green-700">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center text-white">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl tracking-tight font-semibold leading-tight">
+            Our Services
+          </h1>
+          <p class="mt-4 text-white/90 text-base sm:text-lg max-w-2xl mx-auto">
+            Comprehensive lawn care services tailored to your needs. From basic maintenance to complete landscape transformation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Complete Lawn Care Solutions</h2>
+          <p class="mt-3 text-neutral-600 max-w-2xl mx-auto">
+            Professional services designed to keep your lawn healthy, beautiful, and thriving year-round.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12">
+          <!-- Mowing Service -->
+          <div class="reveal">
+            <div class="flex gap-6">
+              <div class="flex-shrink-0">
+                <img src="images/s1.jpg" alt="Professional lawn mowing" class="w-32 h-32 rounded-xl object-cover">
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Mowing</h3>
+                <p class="text-neutral-600 mb-4">Professional, precise lawn mowing for a lush, healthy yard, tailored to your schedule. We maintain the perfect height for your grass type and season.</p>
+                <div class="flex items-center gap-2 text-sm text-emerald-600">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  Weekly & bi-weekly options
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fertilization & Weed Control -->
+          <div class="reveal">
+            <div class="flex gap-6">
+              <div class="flex-shrink-0">
+                <img src="images/s2.jpg" alt="Fertilization and weed control" class="w-32 h-32 rounded-xl object-cover">
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Fertilization & Weed Control</h3>
+                <p class="text-neutral-600 mb-4">Our targeted fertilization nourishes your lawn for vibrant growth, while our effective weed control keeps invasive plants at bay, ensuring a healthy, pristine yard.</p>
+                <div class="flex items-center gap-2 text-sm text-emerald-600">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  8-step seasonal program
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Aeration & Overseeding -->
+          <div class="reveal">
+            <div class="flex gap-6">
+              <div class="flex-shrink-0">
+                <img src="images/s3.jpg" alt="Lawn aeration and overseeding" class="w-32 h-32 rounded-xl object-cover">
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Aeration & Overseeding</h3>
+                <p class="text-neutral-600 mb-4">We aerate your lawn to improve soil health and promote growth, followed by overseeding to thicken your turf, resulting in a lush, vibrant yard.</p>
+                <div class="flex items-center gap-2 text-sm text-emerald-600">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  Fall recommended
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Landscaping -->
+          <div class="reveal">
+            <div class="flex gap-6">
+              <div class="flex-shrink-0">
+                <img src="images/s4.jpg" alt="Landscaping services" class="w-32 h-32 rounded-xl object-cover">
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Landscaping</h3>
+                <p class="text-neutral-600 mb-4">Our expert team designs and maintains stunning landscapes, crafting custom outdoor spaces that enhance your property's beauty and functionality with plants, hardscapes, and more.</p>
+                <div class="flex items-center gap-2 text-sm text-emerald-600">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  Design + install
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mulching -->
+          <div class="reveal">
+            <div class="flex gap-6">
+              <div class="flex-shrink-0">
+                <img src="images/s5.jpg" alt="Mulching services" class="w-32 h-32 rounded-xl object-cover">
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Mulching</h3>
+                <p class="text-neutral-600 mb-4">We buy, deliver, and install the mulch for you! A fresh spread of premium dark hardwood mulch 2 inches thick will give your beds a superb look and adequate nutrition without suffocating your plants.</p>
+                <div class="flex items-center gap-2 text-sm text-emerald-600">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  Premium hardwood mulch
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Bush/Hedge Trimming -->
+          <div class="reveal">
+            <div class="flex gap-6">
+              <div class="flex-shrink-0">
+                <img src="images/s6.jpg" alt="Hedge trimming services" class="w-32 h-32 rounded-xl object-cover">
+              </div>
+              <div class="flex-1">
+                <h3 class="text-xl font-semibold text-neutral-900 mb-2">Bush/Hedge Trimming</h3>
+                <p class="text-neutral-600 mb-4">Regular bush and hedge trimming promotes healthy growth, enhances appearance, and maintains desired shapes. It's best done in late winter or early spring to avoid disrupting blooming cycles.</p>
+                <div class="flex items-center gap-2 text-sm text-emerald-600">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  Seasonal timing
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Landscape Lighting Section -->
+    <section class="bg-gradient-to-br from-neutral-50 to-emerald-50/30">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Landscape Lighting</h2>
+            <p class="mt-4 text-neutral-600 text-lg">
+              We design and install custom lighting solutions to highlight your property's beauty, enhance safety, and create a warm, inviting ambiance for evening enjoyment.
+            </p>
+            <div class="mt-6 flex items-center gap-2 text-emerald-600">
+              <i data-lucide="check-circle" class="w-5 h-5"></i>
+              <span class="font-medium">Custom design</span>
+            </div>
+            <div class="mt-8">
+              <a href="index.html#quote" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500 transition-colors">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                Request a quote
+              </a>
+            </div>
+          </div>
+          <div class="reveal">
+            <img src="images/s4.jpg" alt="Beautiful landscape lighting illuminating a house at night" class="w-full h-96 object-cover rounded-2xl shadow-lg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mosquito Control Section -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal order-2 lg:order-1">
+            <img src="images/s7.jpg" alt="Mosquito control treatment" class="w-full h-96 object-cover rounded-2xl shadow-lg">
+          </div>
+          <div class="reveal order-1 lg:order-2">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Mosquito Control</h2>
+            <p class="mt-4 text-neutral-600 text-lg">
+              Our targeted treatments reduce mosquito populations, creating a safer, more enjoyable outdoor space for you and your family to enjoy.
+            </p>
+            <div class="mt-6 flex items-center gap-2 text-emerald-600">
+              <i data-lucide="check-circle" class="w-5 h-5"></i>
+              <span class="font-medium">Safe & effective</span>
+            </div>
+            <div class="mt-8">
+              <a href="index.html#quote" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500 transition-colors">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                Request a quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grub/Army Worm Control Section -->
+    <section class="bg-gradient-to-br from-neutral-50 to-emerald-50/30">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Grub/Army Worm Control</h2>
+            <p class="mt-4 text-neutral-600 text-lg">
+              We come once a year and apply a product that lasts the entire season. Prevents turf damage by killing grubs and worms when they are young. Needs to be applied end of May/first half of June.
+            </p>
+            <div class="mt-6 flex items-center gap-2 text-emerald-600">
+              <i data-lucide="check-circle" class="w-5 h-5"></i>
+              <span class="font-medium">Annual treatment</span>
+            </div>
+            <div class="mt-8">
+              <a href="index.html#quote" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500 transition-colors">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                Request a quote
+              </a>
+            </div>
+          </div>
+          <div class="reveal">
+            <img src="images/s8.jpg" alt="Grub and army worm control treatment" class="w-full h-96 object-cover rounded-2xl shadow-lg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leaf Removal Section -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal order-2 lg:order-1">
+            <img src="images/s9.jpg" alt="Professional leaf removal service" class="w-full h-96 object-cover rounded-2xl shadow-lg">
+          </div>
+          <div class="reveal order-1 lg:order-2">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Leaf Removal</h2>
+            <p class="mt-4 text-neutral-600 text-lg">
+              This normally time-consuming task becomes a breeze, using high-powered backpack blowers and mowers with mulching kits to round up the leaves efficiently.
+            </p>
+            <div class="mt-6 flex items-center gap-2 text-emerald-600">
+              <i data-lucide="check-circle" class="w-5 h-5"></i>
+              <span class="font-medium">Efficient cleanup</span>
+            </div>
+            <div class="mt-8">
+              <a href="index.html#quote" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500 transition-colors">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                Request a quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Packages -->
+    <section class="bg-gradient-to-br from-neutral-50 to-emerald-50/30">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Service Packages</h2>
+          <p class="mt-3 text-neutral-600 max-w-2xl mx-auto">
+            Choose the package that best fits your lawn care needs, or customize your own.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Basic Package -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <h3 class="text-xl font-semibold text-neutral-900 mb-2">Basic Care</h3>
+              <div class="text-3xl font-bold text-emerald-600 mb-4">$39<span class="text-lg text-neutral-500">/mo</span></div>
+              <ul class="space-y-3 text-sm text-neutral-600">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Bi-weekly mowing
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Basic fertilization
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Weed control
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Edge trimming
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Premium Package -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border-2 border-emerald-500 relative reveal">
+            <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+              <span class="bg-emerald-500 text-white px-4 py-1 rounded-full text-sm font-medium">Most Popular</span>
+            </div>
+            <div class="text-center">
+              <h3 class="text-xl font-semibold text-neutral-900 mb-2">Premium Care</h3>
+              <div class="text-3xl font-bold text-emerald-600 mb-4">$69<span class="text-lg text-neutral-500">/mo</span></div>
+              <ul class="space-y-3 text-sm text-neutral-600">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Weekly mowing
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  8-step fertilization
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Advanced weed control
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Aeration & overseeding
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Pest control
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Complete Package -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-neutral-200 reveal">
+            <div class="text-center">
+              <h3 class="text-xl font-semibold text-neutral-900 mb-2">Complete Care</h3>
+              <div class="text-3xl font-bold text-emerald-600 mb-4">$99<span class="text-lg text-neutral-500">/mo</span></div>
+              <ul class="space-y-3 text-sm text-neutral-600">
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Everything in Premium
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Landscaping maintenance
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Mulching
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Leaf removal
+                </li>
+                <li class="flex items-center gap-2">
+                  <i data-lucide="check" class="w-4 h-4 text-emerald-600"></i>
+                  Seasonal cleanup
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Ready to Get Started?</h2>
+            <p class="mt-4 text-neutral-600">
+              Contact us today to discuss your lawn care needs. We're available Monday through Friday to provide you with a free estimate and answer any questions you may have.
+            </p>
+            
+            <div class="mt-8 space-y-4">
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+                  <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-medium text-neutral-900">Call Us</div>
+                  <a href="tel:+18594946847" class="text-emerald-600 hover:text-emerald-700">1 (859) 494‑6847</a>
+                </div>
+              </div>
+              
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+                  <i data-lucide="clock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-medium text-neutral-900">Business Hours</div>
+                  <div class="text-neutral-600">Monday - Friday: 8am - 6pm</div>
+                </div>
+              </div>
+              
+              <div class="flex items-center gap-3">
+                <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-medium text-neutral-900">Service Area</div>
+                  <div class="text-neutral-600">Lexington, Kentucky & surrounding areas</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reveal">
+            <div class="bg-gradient-to-br from-emerald-50 to-green-50 rounded-2xl p-8">
+              <h3 class="text-xl font-semibold text-neutral-900 mb-4">Get Your Free Estimate</h3>
+              <p class="text-neutral-600 mb-6">Ready to transform your lawn? Get a personalized quote for your property.</p>
+              <a href="index.html#quote" class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500 transition-colors">
+                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                Request a quote
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="relative bg-gradient-to-br from-green-900 via-emerald-800 to-green-700">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <h3 class="text-2xl sm:text-3xl tracking-tight font-semibold text-white">Need lawn care service?</h3>
+          <p class="mt-2 text-emerald-100">Join hundreds of homeowners who trust EPIC for their lawn care needs.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
+          <a href="tel:+18594946847" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-md border border-emerald-300/50 text-white hover:bg-white/10 w-full sm:w-auto">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-200"></i>
+            Call us
+          </a>
+          <a href="index.html#quote" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-emerald-500 text-white font-medium hover:bg-emerald-400 w-full sm:w-auto">
+            <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+            Request a quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
+        <div class="col-span-2 md:col-span-1">
+          <div class="flex items-center gap-3">
+            <div class="h-9 w-9 rounded-md bg-gradient-to-br from-green-700 to-emerald-600 grid place-items-center shadow-sm">
+              <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="leading-tight">
+              <div class="text-lg tracking-tight font-semibold text-green-800">EPIC</div>
+              <div class="text-[10px] uppercase tracking-widest text-emerald-600 font-medium">Lawn Care</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-neutral-600">Unleash the full potential of your outdoor space.</p>
+          <div class="mt-4 flex items-center gap-3">
+            <a href="#" class="w-9 h-9 grid place-items-center rounded-md border border-neutral-200 hover:bg-neutral-50">
+              <i data-lucide="facebook" class="w-4 h-4 text-neutral-700"></i>
+            </a>
+            <a href="#" class="w-9 h-9 grid place-items-center rounded-md border border-neutral-200 hover:bg-neutral-50">
+              <i data-lucide="instagram" class="w-4 h-4 text-neutral-700"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Company</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="index.html" class="text-neutral-600 hover:text-neutral-900">Home</a></li>
+            <li><a href="about.html" class="text-neutral-600 hover:text-neutral-900">About</a></li>
+            <li><a href="work.html" class="text-neutral-600 hover:text-neutral-900">Portfolio</a></li>
+            <li><a href="reviews.html" class="text-neutral-600 hover:text-neutral-900">Reviews</a></li>
+            <li><a href="index.html#quote" class="text-neutral-600 hover:text-neutral-900">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Services</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Fertilization &amp; Weed Control</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Mowing &amp; Edging</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Aeration &amp; Overseeding</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Landscaping</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Get in touch</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li class="flex items-center gap-2 text-neutral-600">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600"></i>
+              Lexington, KY
+            </li>
+            <li>
+              <a href="tel:+18594946847" class="inline-flex items-center gap-2 text-neutral-600 hover:text-neutral-900">
+                <i data-lucide="phone" class="w-4 h-4 text-emerald-600"></i>
+                1 (859) 494‑6847
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-neutral-200 py-6">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-xs text-neutral-500 flex items-center justify-between">
+          <span>© <span id="year"></span> EPIC Lawn Care. All rights reserved.</span>
+          <a href="index.html#quote" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-neutral-100 text-neutral-700 hover:bg-neutral-200">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+            Request a quote
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Icons
+      lucide.createIcons();
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      if (menuBtn) {
+        menuBtn.addEventListener('click', () => {
+          mobileNav.classList.toggle('hidden');
+          menuBtn.innerHTML = '';
+          const icon = document.createElement('i');
+          icon.setAttribute('data-lucide', mobileNav.classList.contains('hidden') ? 'menu' : 'x');
+          icon.className = 'w-5 h-5';
+          menuBtn.appendChild(icon);
+          lucide.createIcons();
+        });
+      }
+
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Reveal on scroll
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('show');
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>

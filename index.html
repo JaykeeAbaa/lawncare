@@ -1,0 +1,705 @@
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EPIC Lawn Care — Lawn Care, Landscaping, Fertilization</title>
+    <meta name="description" content="EPIC Lawn Care transforms ordinary yards into extraordinary outdoor spaces. Serving Lexington, Kentucky &amp; surrounding areas. Get an instant quote.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      :root { color-scheme: light; }
+      body { font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'; }
+      /* Custom range (story + quote) */
+      input[type="range"] {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 100%;
+        background: transparent;
+      }
+      input[type="range"]::-webkit-slider-runnable-track {
+        height: 6px;
+        background: linear-gradient(90deg, #34d399 0%, #10b981 100%);
+        border-radius: 999px;
+      }
+      input[type="range"]::-moz-range-track {
+        height: 6px;
+        background: linear-gradient(90deg, #34d399 0%, #10b981 100%);
+        border-radius: 999px;
+      }
+      input[type="range"]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 22px;
+        height: 22px;
+        background: #ffffff;
+        border: 3px solid #10b981;
+        border-radius: 999px;
+        margin-top: -8px;
+        box-shadow: 0 6px 18px rgba(16, 185, 129, 0.3);
+      }
+      input[type="range"]::-moz-range-thumb {
+        width: 22px;
+        height: 22px;
+        background: #ffffff;
+        border: 3px solid #10b981;
+        border-radius: 999px;
+        box-shadow: 0 6px 18px rgba(16, 185, 129, 0.3);
+      }
+      /* Smooth fade-up utility */
+      .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+      .reveal.show { opacity: 1; transform: translateY(0); }
+    </style>
+  </head>
+
+  <body class="antialiased bg-neutral-50 text-neutral-800">
+    <!-- Top announcement -->
+    <div class="bg-gradient-to-r from-emerald-700 via-emerald-600 to-green-700 text-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-2 text-sm flex items-center justify-center gap-3">
+        <div class="flex items-center gap-2">
+          <i data-lucide="sprout" class="w-4 h-4"></i>
+          <span class="tracking-tight">Instant estimate for 8‑step Fertilization &amp; Weed Control</span>
+        </div>
+        <a href="#quote" class="inline-flex items-center gap-1 text-emerald-50 underline underline-offset-4 decoration-emerald-200 hover:text-white">
+          Click here for a free quote
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/80 border-b border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3">
+          <div class="h-9 w-9 rounded-md bg-gradient-to-br from-green-700 to-emerald-600 grid place-items-center shadow-sm">
+            <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
+          </div>
+          <div class="leading-tight">
+            <div class="text-xl tracking-tight font-semibold text-green-800">EPIC</div>
+            <div class="text-[10px] uppercase tracking-widest text-emerald-600 font-medium">Lawn Care</div>
+          </div>
+        </a>
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="index.html" class="text-neutral-700 hover:text-neutral-900">Home</a>
+          <a href="estimate.html" class="text-neutral-700 hover:text-neutral-900">Estimate</a>
+          <a href="about.html" class="text-neutral-700 hover:text-neutral-900">About</a>
+          <a href="services.html" class="text-neutral-700 hover:text-neutral-900">Services</a>
+          <a href="employment.html" class="text-neutral-700 hover:text-neutral-900">Employment</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-3">
+          <a href="tel:+18594946847" class="inline-flex items-center gap-2 text-sm text-neutral-700 hover:text-neutral-900">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-600"></i>
+            1 (859) 494‑6847
+          </a>
+          <a href="#quote" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 transition-colors">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Get a quote
+          </a>
+        </div>
+        <!-- Mobile -->
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-neutral-200 hover:bg-neutral-100">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="mobileNav" class="md:hidden hidden border-t border-neutral-200 bg-white">
+        <div class="px-4 py-3 flex flex-col gap-3 text-sm">
+          <a href="index.html" class="py-2">Home</a>
+          <a href="estimate.html" class="py-2">Estimate</a>
+          <a href="about.html" class="py-2">About</a>
+          <a href="services.html" class="py-2">Services</a>
+          <a href="employment.html" class="py-2">Employment</a>
+          <a href="#quote" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            Get a quote
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative">
+      <div class="absolute inset-0">
+        <img src="images/img5.jpg" alt="Lush green lawn" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-green-900/70 via-emerald-900/50 to-transparent"></div>
+      </div>
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-20 pb-28">
+        <div class="max-w-2xl text-white">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur px-3 py-1.5 rounded-full ring-1 ring-white/20 mb-4">
+            <i data-lucide="map-pin" class="w-4 h-4 text-emerald-300"></i>
+            <span class="text-sm">Lexington, Kentucky &amp; surrounding areas</span>
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl tracking-tight font-semibold leading-tight">
+            From weeds to wow — lawn care that looks and feels EPIC
+          </h1>
+          <p class="mt-4 text-white/90 text-base sm:text-lg max-w-xl">
+            With 15+ years of care, fertilization, and landscaping, we turn ordinary yards into extraordinary havens of beauty.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row items-start sm:items-center gap-3">
+            <a href="#quote" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-emerald-500 text-white font-medium hover:bg-emerald-400 w-full sm:w-auto">
+              <i data-lucide="wand-2" class="w-5 h-5"></i>
+              Instant quote
+            </a>
+            <a href="services.html" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md border border-white/30 text-white hover:bg-white/10 w-full sm:w-auto">
+              <i data-lucide="list-checks" class="w-5 h-5"></i>
+              Explore services
+            </a>
+          </div>
+          <div class="mt-6 flex items-center gap-4">
+            <div class="flex items-center text-yellow-300">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="text-sm text-white/90"><span class="font-medium">5.0</span> from <span class="font-medium">330</span> reviews</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="bg-white border-y border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="rounded-xl border border-neutral-200 p-6 bg-neutral-50/50 reveal">
+          <div class="text-2xl font-semibold tracking-tight text-green-800"><span data-counter="15">0</span>+</div>
+          <div class="text-sm text-neutral-600 mt-1">Years of experience</div>
+        </div>
+        <div class="rounded-xl border border-neutral-200 p-6 bg-neutral-50/50 reveal">
+          <div class="text-2xl font-semibold tracking-tight text-green-800"><span data-counter="800">0</span>+</div>
+          <div class="text-sm text-neutral-600 mt-1">Projects completed</div>
+        </div>
+        <div class="rounded-xl border border-neutral-200 p-6 bg-neutral-50/50 reveal">
+          <div class="text-2xl font-semibold tracking-tight text-green-800"><span data-counter="10">0</span></div>
+          <div class="text-sm text-neutral-600 mt-1">Experienced employees</div>
+        </div>
+        <div class="rounded-xl border border-neutral-200 p-6 bg-neutral-50/50 reveal">
+          <div class="text-2xl font-semibold tracking-tight text-green-800"><span data-counter="50">0</span>+</div>
+          <div class="text-sm text-neutral-600 mt-1">Covered locations</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Story: From Assess to Thrive -->
+    <section id="story" class="relative">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">A simple plan to a lawn you love</h2>
+            <p class="mt-4 text-neutral-600">
+              We assess your soil and weeds, treat with science-backed fertilization, and maintain so your yard thrives season after season.
+            </p>
+            <div class="mt-8 space-y-5">
+              <div class="flex gap-4">
+                <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+                  <i data-lucide="scan-line" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-medium">Assess</div>
+                  <p class="text-sm text-neutral-600">Soil pH, grass type, shade, and problem spots—mapped and prioritized.</p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+                  <i data-lucide="test-tube" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-medium">Treat</div>
+                  <p class="text-sm text-neutral-600">Targeted fertilization and weed control in an 8‑step seasonal program.</p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+                  <i data-lucide="sun" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="font-medium">Thrive</div>
+                  <p class="text-sm text-neutral-600">Ongoing maintenance with mowing, edging, and overseeding for density.</p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href="#quote" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500 w-full sm:w-auto">
+                <i data-lucide="clipboard-signature" class="w-4 h-4"></i>
+                Start your plan
+              </a>
+              <a href="services.html" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md border border-neutral-300 text-neutral-800 hover:bg-neutral-50 text-sm w-full sm:w-auto">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+                View services
+              </a>
+            </div>
+          </div>
+          <!-- Image Display -->
+          <div class="reveal">
+            <div class="rounded-2xl overflow-hidden border border-neutral-200 shadow-sm">
+              <img src="images/img2.jpg" alt="Project showcase" class="w-full h-72 sm:h-96 object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex items-end justify-between gap-6">
+          <div>
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold text-neutral-900">Services tailored to your lawn</h2>
+            <p class="mt-3 text-neutral-600">Everything you need, timed to the season and your yard’s unique needs.</p>
+          </div>
+          <a href="#quote" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-md border border-neutral-300 text-neutral-800 hover:bg-neutral-50 text-sm">
+            <i data-lucide="calendar-clock" class="w-4 h-4"></i>
+            Schedule a visit
+          </a>
+        </div>
+
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Fertilization -->
+          <div class="group rounded-xl border border-neutral-200 hover:border-emerald-300 hover:shadow-sm transition-all p-6 reveal bg-neutral-50/30">
+            <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+              <i data-lucide="test-tube-2" class="w-5 h-5"></i>
+            </div>
+            <h3 class="mt-4 font-medium tracking-tight">Fertilization &amp; Weed Control</h3>
+            <p class="mt-2 text-sm text-neutral-600">8‑step program to feed roots, strengthen turf, and keep weeds out.</p>
+            <div class="mt-4 flex items-center gap-2 text-emerald-700 text-sm">
+              <i data-lucide="check-circle" class="w-4 h-4"></i> Seasonal plan
+            </div>
+          </div>
+          <!-- Mowing -->
+          <div class="group rounded-xl border border-neutral-200 hover:border-emerald-300 hover:shadow-sm transition-all p-6 reveal bg-neutral-50/30">
+            <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+              <i data-lucide="scissors" class="w-5 h-5"></i>
+            </div>
+            <h3 class="mt-4 font-medium tracking-tight">Mowing &amp; Edging</h3>
+            <p class="mt-2 text-sm text-neutral-600">Clean, consistent cuts and crisp edges that boost curb appeal.</p>
+            <div class="mt-4 flex items-center gap-2 text-emerald-700 text-sm">
+              <i data-lucide="check-circle" class="w-4 h-4"></i> Weekly &amp; bi‑weekly
+            </div>
+          </div>
+          <!-- Aeration -->
+          <div class="group rounded-xl border border-neutral-200 hover:border-emerald-300 hover:shadow-sm transition-all p-6 reveal bg-neutral-50/30">
+            <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+              <i data-lucide="wind" class="w-5 h-5"></i>
+            </div>
+            <h3 class="mt-4 font-medium tracking-tight">Aeration &amp; Overseeding</h3>
+            <p class="mt-2 text-sm text-neutral-600">Open the soil and thicken your turf for a denser, healthier lawn.</p>
+            <div class="mt-4 flex items-center gap-2 text-emerald-700 text-sm">
+              <i data-lucide="check-circle" class="w-4 h-4"></i> Fall recommended
+            </div>
+          </div>
+          <!-- Landscaping -->
+          <div class="group rounded-xl border border-neutral-200 hover:border-emerald-300 hover:shadow-sm transition-all p-6 reveal bg-neutral-50/30">
+            <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+              <i data-lucide="trees" class="w-5 h-5"></i>
+            </div>
+            <h3 class="mt-4 font-medium tracking-tight">Landscaping</h3>
+            <p class="mt-2 text-sm text-neutral-600">Mulch, planting, bed design, and seasonal cleanups.</p>
+            <div class="mt-4 flex items-center gap-2 text-emerald-700 text-sm">
+              <i data-lucide="check-circle" class="w-4 h-4"></i> Design + install
+            </div>
+          </div>
+          <!-- Pest & Grub -->
+          <div class="group rounded-xl border border-neutral-200 hover:border-emerald-300 hover:shadow-sm transition-all p-6 reveal bg-neutral-50/30">
+            <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+              <i data-lucide="bug" class="w-5 h-5"></i>
+            </div>
+            <h3 class="mt-4 font-medium tracking-tight">Pest &amp; Grub Control</h3>
+            <p class="mt-2 text-sm text-neutral-600">Protect your roots from damage and maintain color.</p>
+            <div class="mt-4 flex items-center gap-2 text-emerald-700 text-sm">
+              <i data-lucide="check-circle" class="w-4 h-4"></i> Preventative plan
+            </div>
+          </div>
+          <!-- Leaf Removal -->
+          <div class="group rounded-xl border border-neutral-200 hover:border-emerald-300 hover:shadow-sm transition-all p-6 reveal bg-neutral-50/30">
+            <div class="h-10 w-10 rounded-lg bg-emerald-50 text-emerald-600 grid place-items-center">
+              <i data-lucide="leaf" class="w-5 h-5"></i>
+            </div>
+            <h3 class="mt-4 font-medium tracking-tight">Leaf &amp; Debris Cleanup</h3>
+            <p class="mt-2 text-sm text-neutral-600">Tidy beds and lawns for healthy growth and neat appearance.</p>
+            <div class="mt-4 flex items-center gap-2 text-emerald-700 text-sm">
+              <i data-lucide="check-circle" class="w-4 h-4"></i> Seasonal
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Gallery -->
+    <section id="work" class="bg-gradient-to-br from-neutral-50 to-emerald-50/30">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold">Recent transformations</h2>
+            <p class="mt-3 text-neutral-600">Results that speak for themselves.</p>
+          </div>
+          <a href="#quote" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-md bg-emerald-600 text-white text-sm font-medium hover:bg-emerald-500">
+            <i data-lucide="phone-call" class="w-4 h-4"></i>
+            Book a walkthrough
+          </a>
+        </div>
+        <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-xl overflow-hidden bg-white border border-neutral-200 reveal">
+            <img src="images/gallery1.jpg" alt="Freshly mowed stripes" class="w-full h-56 object-cover">
+            <div class="p-4">
+              <div class="text-sm text-neutral-600">Mowing &amp; Edging</div>
+              <div class="font-medium tracking-tight">Clean lines, bold stripes</div>
+            </div>
+          </div>
+          <div class="rounded-xl overflow-hidden bg-white border border-neutral-200 reveal">
+            <img src="images/gallery2.jpg" alt="Lush landscaped beds" class="w-full h-56 object-cover">
+            <div class="p-4">
+              <div class="text-sm text-neutral-600">Landscaping</div>
+              <div class="font-medium tracking-tight">New beds &amp; seasonal color</div>
+            </div>
+          </div>
+          <div class="rounded-xl overflow-hidden bg-white border border-neutral-200 reveal">
+            <img src="images/gallery3.jpg" alt="Thick green lawn" class="w-full h-56 object-cover">
+            <div class="p-4">
+              <div class="text-sm text-neutral-600">Fertilization Program</div>
+              <div class="font-medium tracking-tight">Thicker, deeper green</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex items-end justify-between">
+          <div>
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold">Trusted by our customers</h2>
+            <p class="mt-3 text-neutral-600">Real reviews from homeowners like you.</p>
+          </div>
+          <div class="hidden md:flex items-center gap-2 text-sm">
+            <div class="flex items-center text-yellow-500">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <span class="text-neutral-600">5.0 • 330 ratings</span>
+          </div>
+        </div>
+
+        <div class="mt-10 grid md:grid-cols-3 gap-6">
+          <div class="rounded-xl border border-emerald-200/60 bg-emerald-50/30 p-6 reveal">
+            <div class="flex items-center gap-2 text-yellow-500">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="mt-3 text-neutral-700">EPIC keeps our lawn looking incredible. Professional, punctual, and the results are night and day.</p>
+            <div class="mt-4 text-sm text-neutral-600">Lenore D. — Google</div>
+          </div>
+          <div class="rounded-xl border border-emerald-200/60 bg-emerald-50/30 p-6 reveal">
+            <div class="flex items-center gap-2 text-yellow-500">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star-half" class="w-4 h-4"></i>
+            </div>
+            <p class="mt-3 text-neutral-700">Four years with EPIC and the crew is always dependable. Our flower beds and lawn get compliments weekly.</p>
+            <div class="mt-4 text-sm text-neutral-600">Cindy M. — Facebook</div>
+          </div>
+          <div class="rounded-xl border border-emerald-200/60 bg-emerald-50/30 p-6 reveal">
+            <div class="flex items-center gap-2 text-yellow-500">
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            </div>
+            <p class="mt-3 text-neutral-700">Delighted with the service and communication. Their fertilization plan really works.</p>
+            <div class="mt-4 text-sm text-neutral-600">Charles C. — Google</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quote / Estimator -->
+    <section id="quote" class="relative">
+      <div class="absolute inset-0 -z-10">
+        <div class="absolute inset-0 bg-gradient-to-br from-green-900 via-emerald-800 to-green-700"></div>
+        <img src="images/img5.jpg" class="absolute inset-0 w-full h-full object-cover mix-blend-overlay opacity-30" alt="Lawn background texture">
+      </div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div class="text-white">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold">Get your instant lawn care estimate</h2>
+            <p class="mt-3 text-emerald-100">Answer a couple of quick questions and we’ll tailor a plan for your yard.</p>
+
+            <div class="mt-6 flex flex-col gap-3">
+              <div class="inline-flex items-center gap-2 text-emerald-100 text-sm">
+                <i data-lucide="badge-check" class="w-4 h-4 text-emerald-300"></i> No obligation
+              </div>
+              <div class="inline-flex items-center gap-2 text-emerald-100 text-sm">
+                <i data-lucide="shield" class="w-4 h-4 text-emerald-300"></i> Guaranteed service
+              </div>
+              <div class="inline-flex items-center gap-2 text-emerald-100 text-sm">
+                <i data-lucide="clock-3" class="w-4 h-4 text-emerald-300"></i> Takes 60 seconds
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 shadow-lg border border-emerald-100">
+            <form class="space-y-5">
+              <div>
+                <label class="block text-sm font-medium text-neutral-800 tracking-tight">Address</label>
+                <input type="text" placeholder="123 Green St, Lexington KY" class="mt-2 w-full rounded-md border border-neutral-300 px-3 py-2 outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 text-sm">
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-neutral-800 tracking-tight">Lot size (approx.)</label>
+                  <select class="mt-2 w-full rounded-md border border-neutral-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                    <option>Under 5,000 sq ft</option>
+                    <option>5,000 - 10,000 sq ft</option>
+                    <option>10,000 - 15,000 sq ft</option>
+                    <option>15,000 - 20,000 sq ft</option>
+                    <option>20,000 - 30,000 sq ft</option>
+                    <option>Over 30,000 sq ft</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-neutral-800 tracking-tight">Lawn condition</label>
+                  <select class="mt-2 w-full rounded-md border border-neutral-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                    <option>Needs love</option>
+                    <option>Average</option>
+                    <option>Great</option>
+                  </select>
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-neutral-800 tracking-tight">Services</label>
+                  <div class="mt-2 grid grid-cols-2 gap-2 text-sm">
+                    <label class="flex items-center gap-2 rounded-md border border-neutral-300 px-3 py-2 hover:bg-neutral-50 cursor-pointer">
+                      <input type="checkbox" class="accent-emerald-600" checked="">
+                      Fertilization
+                    </label>
+                    <label class="flex items-center gap-2 rounded-md border border-neutral-300 px-3 py-2 hover:bg-neutral-50 cursor-pointer">
+                      <input type="checkbox" class="accent-emerald-600">
+                      Mowing
+                    </label>
+                    <label class="flex items-center gap-2 rounded-md border border-neutral-300 px-3 py-2 hover:bg-neutral-50 cursor-pointer">
+                      <input type="checkbox" class="accent-emerald-600">
+                      Aeration
+                    </label>
+                    <label class="flex items-center gap-2 rounded-md border border-neutral-300 px-3 py-2 hover:bg-neutral-50 cursor-pointer">
+                      <input type="checkbox" class="accent-emerald-600">
+                      Landscaping
+                    </label>
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-neutral-800 tracking-tight">Contact</label>
+                  <input type="tel" placeholder="(859) 555‑0123" class="mt-2 w-full rounded-md border border-neutral-300 px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                </div>
+              </div>
+
+              <div class="p-4 rounded-lg bg-neutral-50 border border-neutral-200">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <div class="text-sm text-neutral-600">Starting from</div>
+                    <div class="text-xl font-semibold tracking-tight text-green-800">$49/mo</div>
+                  </div>
+                  <div class="text-xs text-neutral-500">Custom pricing available</div>
+                </div>
+              </div>
+
+              <button type="button" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-md bg-emerald-600 text-white font-medium hover:bg-emerald-500">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                Get my quote
+              </button>
+              <p class="text-xs text-neutral-500">By continuing you agree to be contacted about your estimate.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+          <div class="reveal">
+            <h2 class="text-3xl sm:text-4xl tracking-tight font-semibold">Locally owned. Community focused.</h2>
+            <p class="mt-3 text-neutral-600">We’re a Lexington team committed to reliability, communication, and results. Our crews are trained, insured, and geared to treat your lawn like our own.</p>
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-center gap-3 text-neutral-700">
+                <i data-lucide="check" class="w-5 h-5 text-emerald-600"></i>
+                Licensed &amp; insured
+              </li>
+              <li class="flex items-center gap-3 text-neutral-700">
+                <i data-lucide="check" class="w-5 h-5 text-emerald-600"></i>
+                Guaranteed service
+              </li>
+              <li class="flex items-center gap-3 text-neutral-700">
+                <i data-lucide="check" class="w-5 h-5 text-emerald-600"></i>
+                Transparent pricing
+              </li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <div class="rounded-2xl overflow-hidden border border-neutral-200">
+              <img src="images/img6.jpg" alt="Our crew at work" class="w-full h-80 object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="relative bg-gradient-to-br from-green-900 via-emerald-800 to-green-700">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <h3 class="text-2xl sm:text-3xl tracking-tight font-semibold text-white">Ready for a lawn that turns heads?</h3>
+          <p class="mt-2 text-emerald-100">Join hundreds of homeowners who trust EPIC.</p>
+        </div>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto">
+          <a href="tel:+18594946847" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-md border border-emerald-300/50 text-white hover:bg-white/10 w-full sm:w-auto">
+            <i data-lucide="phone" class="w-4 h-4 text-emerald-200"></i>
+            Call us
+          </a>
+          <a href="#quote" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-emerald-500 text-white font-medium hover:bg-emerald-400 w-full sm:w-auto">
+            <i data-lucide="clipboard-check" class="w-4 h-4"></i>
+            Request a quote
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 grid md:grid-cols-4 gap-10">
+        <div class="col-span-2 md:col-span-1">
+          <div class="flex items-center gap-3">
+            <div class="h-9 w-9 rounded-md bg-gradient-to-br from-green-700 to-emerald-600 grid place-items-center shadow-sm">
+              <i data-lucide="leaf" class="w-5 h-5 text-white"></i>
+            </div>
+            <div class="leading-tight">
+              <div class="text-lg tracking-tight font-semibold text-green-800">EPIC</div>
+              <div class="text-[10px] uppercase tracking-widest text-emerald-600 font-medium">Lawn Care</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-neutral-600">Unleash the full potential of your outdoor space.</p>
+          <div class="mt-4 flex items-center gap-3">
+            <a href="#" class="w-9 h-9 grid place-items-center rounded-md border border-neutral-200 hover:bg-neutral-50">
+              <i data-lucide="facebook" class="w-4 h-4 text-neutral-700"></i>
+            </a>
+            <a href="#" class="w-9 h-9 grid place-items-center rounded-md border border-neutral-200 hover:bg-neutral-50">
+              <i data-lucide="instagram" class="w-4 h-4 text-neutral-700"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Company</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="about.html" class="text-neutral-600 hover:text-neutral-900">About</a></li>
+            <li><a href="work.html" class="text-neutral-600 hover:text-neutral-900">Portfolio</a></li>
+            <li><a href="reviews.html" class="text-neutral-600 hover:text-neutral-900">Reviews</a></li>
+            <li><a href="#quote" class="text-neutral-600 hover:text-neutral-900">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Services</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Fertilization &amp; Weed Control</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Mowing &amp; Edging</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Aeration &amp; Overseeding</a></li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-neutral-900">Landscaping</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-sm font-medium tracking-tight text-neutral-900">Get in touch</div>
+          <ul class="mt-3 space-y-2 text-sm">
+            <li class="flex items-center gap-2 text-neutral-600">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600"></i>
+              Lexington, KY
+            </li>
+            <li>
+              <a href="tel:+18594946847" class="inline-flex items-center gap-2 text-neutral-600 hover:text-neutral-900">
+                <i data-lucide="phone" class="w-4 h-4 text-emerald-600"></i>
+                1 (859) 494‑6847
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-neutral-200 py-6">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-xs text-neutral-500 flex items-center justify-between">
+          <span>© <span id="year"></span> EPIC Lawn Care. All rights reserved.</span>
+          <a href="#quote" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-neutral-100 text-neutral-700 hover:bg-neutral-200">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+            Request a quote
+          </a>
+        </div>
+      </div>
+    </footer>
+
+
+    <script>
+      // Icons
+      lucide.createIcons();
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileNav = document.getElementById('mobileNav');
+      if (menuBtn) {
+        menuBtn.addEventListener('click', () => {
+          mobileNav.classList.toggle('hidden');
+          menuBtn.innerHTML = '';
+          const icon = document.createElement('i');
+          icon.setAttribute('data-lucide', mobileNav.classList.contains('hidden') ? 'menu' : 'x');
+          icon.className = 'w-5 h-5';
+          menuBtn.appendChild(icon);
+          lucide.createIcons();
+        });
+      }
+
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Reveal on scroll
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add('show');
+        });
+      }, { threshold: 0.12 });
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      // Counters
+      const counters = document.querySelectorAll('[data-counter]');
+      const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const target = parseInt(el.getAttribute('data-counter'), 10);
+          let start = 0;
+          const inc = Math.ceil(target / 40);
+          const step = () => {
+            start += inc;
+            if (start >= target) { start = target; }
+            el.textContent = start.toLocaleString();
+            if (start < target) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+          counterObserver.unobserve(el);
+        });
+      }, { threshold: 0.6 });
+      counters.forEach((el) => counterObserver.observe(el));
+
+
+
+    </script>
+  
+
+
+</body></html>
